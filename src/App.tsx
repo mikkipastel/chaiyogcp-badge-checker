@@ -3,6 +3,8 @@ import { Search, Award, CheckCircle2, XCircle, Trophy, ExternalLink, Loader2, In
 import { motion, AnimatePresence } from 'motion/react';
 import eligibleBadgesDataRaw from './data/eligible-badges.json';
 import { Badge, UserBadge, BadgeData } from './types';
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics } from "@vercel/analytics/next";
 
 const eligibleBadgesData = eligibleBadgesDataRaw as BadgeData;
 
