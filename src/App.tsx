@@ -355,6 +355,9 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      <SpeedInsights />
+      <Analytics />
     </div>
   );
 }
