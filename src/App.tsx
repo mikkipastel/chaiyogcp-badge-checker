@@ -2,16 +2,11 @@ import React, { useState, useEffect } from 'react';
 import { Search, Award, CheckCircle2, XCircle, Trophy, ExternalLink, Loader2, Info, Github } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import eligibleBadgesDataRaw from './data/eligible-badges.json';
-import tier1Image from '/image/chaiyogcp-2026-tier-1.png?url';
-import tier2Image from '/image/chaiyogcp-2026-tier-2.png?url';
 import { Badge, UserBadge, BadgeData } from './types';
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { Analytics } from "@vercel/analytics/react";
 
 const eligibleBadgesData = eligibleBadgesDataRaw as BadgeData;
-
-// Map images for tiers
-const tierImageMap = [tier1Image, tier2Image];
 
 export default function App() {
   const [profileUrl, setProfileUrl] = useState('');
@@ -261,7 +256,7 @@ export default function App() {
                       targetTotal={tier.minTotalBadges}
                       currentSkill={stats.skillBadgeCount}
                       targetSkill={tier.minSkillBadges}
-                      imageUrl={tierImageMap[index]}
+                      imageUrl={tier.imageUrl}
                     />
                   </React.Fragment>
                 ))}
