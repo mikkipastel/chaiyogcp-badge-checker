@@ -1,17 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import ReactGA from 'react-ga4';
 import { Search, Award, CheckCircle2, XCircle, Trophy, ExternalLink, Loader2, Info, Github } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import eligibleBadgesDataRaw from './data/eligible-badges.json';
 import { Badge, UserBadge, BadgeData } from './types';
 
 const eligibleBadgesData = eligibleBadgesDataRaw as BadgeData;
-
-// Initialize GA
-const GA_ID = import.meta.env.VITE_GA_MEASUREMENT_ID;
-if (GA_ID) {
-  ReactGA.initialize(GA_ID);
-}
 
 export default function App() {
   const [profileUrl, setProfileUrl] = useState('');
@@ -42,12 +35,6 @@ export default function App() {
       minute: '2-digit'
     });
   };
-
-  useEffect(() => {
-    if (GA_ID) {
-      ReactGA.send({ hitType: "pageview", page: window.location.pathname });
-    }
-  }, []);
 
   const fetchProfile = async () => {
     const isValidUrl = 
