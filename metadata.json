@@ -1,0 +1,5 @@
+{
+  "name": "ChaiyoGCP Badge Checker",
+  "description": "Check your Google Cloud badges eligibility and calculate scores for the ChaiyoGCP program.",
+  "requestFramePermissions": []
+}

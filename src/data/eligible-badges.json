@@ -1,0 +1,223 @@
+{
+  "year": 2026,
+  "startDate": "2026-03-19T12:00:00+07:00",
+  "endDate": "2026-04-12T23:59:59+07:00",
+  "rewardTiers": [
+    {
+      "tier": "Tier 1",
+      "title": "เสื้อยืดและสติกเกอร์",
+      "minTotalBadges": 8,
+      "minSkillBadges": 5,
+      "imageUrl": "/image/chaiyogcp-2026-tier-1.png"
+    },
+    {
+      "tier": "Tier 2",
+      "title": "เสื้อยืด, ซองใส่แล็ปท็อป และสติกเกอร์",
+      "minTotalBadges": 15,
+      "minSkillBadges": 8,
+      "imageUrl": "/image/chaiyogcp-2026-tier-2.png"
+    }
+  ],
+  "badges": [
+    {
+      "name": "Deploy Multi-Agent Architectures",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Develop Gen AI Apps with Gemini and Streamlit",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Enhance Gemini Model Capabilities",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Kickstarting Application Development with Gemini Code Assist",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Prompt Design in Vertex AI",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Automate Data Capture at Scale with Document AI",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Create ML Models with BigQuery ML",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Engineer Data for Predictive Modeling with BigQuery ML",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Implement Multimodal Vector Search with BigQuery",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Perform Predictive Data Analysis in BigQuery",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Configure Service Accounts and IAM Roles for Google Cloud",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Implement Cloud Security Fundamentals on Google Cloud",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Mitigate Threats and Vulnerabilities with Security Command Center",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Monitor and Log with Google Cloud Observability",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Monitoring in Google Cloud",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Use APIs to Work with Cloud Storage",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Cloud Run Functions: 3 Ways",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Deploy Kubernetes Applications on Google Cloud",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Develop Serverless Applications on Cloud Run",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Manage Kubernetes in Google Cloud",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "The Basics of Google Cloud Compute",
+      "points": 3,
+      "category": "Skill Badge"
+    },
+    {
+      "name": "Build AI Agents with Enterprise Databases",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Build Generative AI Agents with Vertex AI and Flutter",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Build intelligent agents with Agent Development Kit (ADK)",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Create Embeddings, Vector Search, and RAG with BigQuery",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Deploy Multi-Agent Systems with Agent Development Kit (ADK) and Agent Engine",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Vector Search and Embeddings",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Gemini for Application Developers",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Gemini for Cloud Architects",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Gemini for DevOps Engineers",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Gemini for Network Engineers",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Gemini for Security Engineers",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Agent Assist and its Gen AI Capabilities",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Create Agents with Generative Playbooks",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Vertex AI Search for Commerce",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "AI Boost Bites: Automate tasks with Gemini and Apps Script",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Google Cloud Computing Foundations: Cloud Computing Fundamentals",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Streamline App Development with Gemini Code Assist",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Introduction to Security in the World of AI",
+      "points": 1,
+      "category": "Regular Badge"
+    },
+    {
+      "name": "Model Armor: Securing AI Deployments",
+      "points": 1,
+      "category": "Regular Badge"
+    }
+  ]
+}
